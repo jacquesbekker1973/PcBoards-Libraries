@@ -1,0 +1,108 @@
+(footprint "RE78E5.0-1.0"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 13.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9543865e-18df-4fea-91e9-92e7ad9648b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "RE78E5.0-1.0"
+		(at 0 15.4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4c9348ac-5fb7-4126-8468-ab4f4be645ab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "016b0e1e-a0a7-4253-8c00-b4970a6b3aca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b7d7c844-b380-41e7-bbc9-8da46c433132")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8.29 -8.5)
+		(end 3.21 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "292db015-e9e3-476c-8e32-6fdb0fe21ef1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 16.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c19e46cb-b910-4a00-8a57-b99f289b67ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -5.08 -2)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "c389625d-66fe-4011-9c63-3e76273952e1")
+	)
+	(pad "2" thru_hole oval
+		(at -2.54 -2)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "40929f69-62b9-4e04-ab81-a31d92120476")
+	)
+	(pad "3" thru_hole roundrect
+		(at 0 -2)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.15)
+		(uuid "d4d49497-d322-42a2-b68b-f58dd0ce8cc3")
+	)
+	(embedded_fonts no)
+)

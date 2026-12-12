@@ -19,7 +19,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "SN74ACT17PWR"
 			(at 2.032 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30,7 +30,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:TSSOP-14-1EP_4.4x5mm_P0.65mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
