@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "KiCadRegulators:RE78E5.0-1.0"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

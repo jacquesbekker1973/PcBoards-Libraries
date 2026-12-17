@@ -18,8 +18,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 0 0 0)
+		(property "Value" "R-78E5.0-1.0"
+			(at 0 4.826 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
